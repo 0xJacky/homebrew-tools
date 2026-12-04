@@ -5,23 +5,23 @@ class Pofile < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/0xJacky/pofile/releases/download/v1.2.0/pofile-darwin-amd64.tar.gz"
-      sha256 "0a3e544c30132341247f0f886f91f1d0e1580874aa922c8b1d48f7a66205789b"
+      url "https://github.com/0xJacky/pofile/releases/download/v1.2.1/pofile-darwin-amd64.tar.gz"
+      sha256 "7f63b66344614c6f185de6f6368e53ecb6f89facb27d60c60dcb76e25c54d64c"
     end
     on_arm do
-      url "https://github.com/0xJacky/pofile/releases/download/v1.2.0/pofile-darwin-arm64.tar.gz"
-      sha256 "703bd13c262845667510637b1ccdef21c1aa06eb1fb71856a9327702c86213e1"
+      url "https://github.com/0xJacky/pofile/releases/download/v1.2.1/pofile-darwin-arm64.tar.gz"
+      sha256 "ccb3a5a38c38ac0168b34cd962261b0d289f275298e0db4315d82f033ca50acf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/0xJacky/pofile/releases/download/v1.2.0/pofile-linux-amd64.tar.gz"
-      sha256 "8486413eaff5acdf3eff68772f722239250ee0f23cc5ddb8431c2920b4c6767a"
+      url "https://github.com/0xJacky/pofile/releases/download/v1.2.1/pofile-linux-amd64.tar.gz"
+      sha256 "331bddce8691d639d69a99759aab604d07a8e845fa3956a3d12baee8631dae30"
     end
     on_arm do
-      url "https://github.com/0xJacky/pofile/releases/download/v1.2.0/pofile-linux-arm64.tar.gz"
-      sha256 "84d1aeb03540eebe57024deae87c7139abdc0d82b7af496a19b6337ba8f99142"
+      url "https://github.com/0xJacky/pofile/releases/download/v1.2.1/pofile-linux-arm64.tar.gz"
+      sha256 "23a01e205fba91ee7e37b24d5f1b44d68af5a253e2ebb30e7c11cf53b6f6e087"
     end
   end
 
