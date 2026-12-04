@@ -1,7 +1,6 @@
 class Pofile < Formula
   desc "Translate gettext catalogs from the command-line, built for AI agents"
   homepage "https://github.com/0xJacky/pofile"
-  version "1.2.0"
   license "MIT"
 
   on_macos do
