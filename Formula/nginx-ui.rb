@@ -5,23 +5,23 @@ class NginxUi < Formula
 
   on_macos do
     on_intel do
-      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.3.0/nginx-ui-macos-64.tar.gz"
-      sha256  "f1e8a08ae4959f8b01f20c7a5431cdb9884c143ea9ba774f53e32b8e77e9add8"
+      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.4.0/nginx-ui-macos-64.tar.gz"
+      sha256  "66a5ab66dfd83dc548ca9fecf0393928e4889bb65db581a0147a1288c77294ed"
     end
     on_arm do
-      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.3.0/nginx-ui-macos-arm64-v8a.tar.gz"
-      sha256  "f89e8204e90a74bc658c27d8b226605e0da479e1015bd39bc6c4cfb906d29753"
+      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.4.0/nginx-ui-macos-arm64-v8a.tar.gz"
+      sha256  "09f0af955cb9ae18c89db39811ea868fdb3d094f22fb081d4d937eec7759fad3"
     end
   end
 
   on_linux do
     on_intel do
-      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.3.0/nginx-ui-linux-64.tar.gz"
-      sha256  "6e982b79d94aacd6e27045f4d9c7e59915c899a596516b4b0a535dd019e0622b"
+      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.4.0/nginx-ui-linux-64.tar.gz"
+      sha256  "96ea4aa4164b099decb3518fb67f5c444c41056979e2ca008c1b8dadb5ef9b15"
     end
     on_arm do
-      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.3.0/nginx-ui-linux-arm64-v8a.tar.gz"
-      sha256  "46da110b517313ac46d1e8fb9079337b7d907f5c623a15813273a148357c5838"
+      url     "https://github.com/0xJacky/nginx-ui/releases/download/v3.4.0/nginx-ui-linux-arm64-v8a.tar.gz"
+      sha256  "2f711d30d1fae781eda1d55e4767fcd3fdf4dd991beabbdffb554376e156c7ff"
     end
   end
 
